@@ -1,0 +1,212 @@
+body{
+    margin: 0;
+   
+}
+
+h1,h2,h3,h4,h5,h6{
+    margin: 0;    
+}
+.hero{
+    /* background-color: yellowgreen; */
+}
+.container{
+    /* background-color: rgb(151, 135, 214); */
+    height: 100vh;
+    width: 85%;
+    margin: auto;
+}
+.hero-info{
+
+    width: 50%;
+    float: left;
+}
+
+.mar-top-70{
+    margin-top: 70px;
+}
+.clear-fix{
+    clear: both;
+}
+.text-black{
+  color: #101828;
+
+}
+.text-grey{
+    color: #4A5565;
+}
+.hero-info h1{   
+    font-family: "Arimo", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    width: 95%;
+    margin:0  auto 25px;
+    padding-top: 40px;
+   
+}
+.hero-info p{   
+    font-family: "Arimo", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    width: 95%;
+   margin:0  auto 40px 25px;
+}
+.button-black{
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: "Arimo", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 25px;
+    padding: 20px;
+    border-radius: 12px;
+ 
+}
+.button-white{
+    background-color: #FFFFFF;
+    color: #000000;
+    font-family: "Arimo", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 10px;
+    padding: 20px;
+    border-radius: 12px;
+    border:1px #000000 solid ; 
+}
+.text-center{
+    text-align: center;
+}
+.margin-y-20px{
+    margin-top: 20px; 
+}
+.sec-img{
+    width: 30%;  
+    margin: 47px 70px;
+    padding-top: 91px;
+    /* border-radius: 16px; */
+}
+.why-choose-us{
+    
+}
+.title{
+    /* background-color: yellowgreen; */
+    text-align: center;
+}
+.sec-title{
+    padding: 15px 0px 0px;    
+    font-size: 25px;
+    font-family: "Arimo", sans-serif;
+    font-weight: 600;
+}
+.sec-content{
+font-size: 16px;
+font-family: "Arimo", sans-serif;
+font-weight: 600;
+width: 50%;
+margin: 15px auto;
+}
+.benefits-cards{
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+
+}
+.card{
+    background-color: #DBEAFE;
+    width:30% ;
+    float: left;   
+    margin-top: 10px;   
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.special-card-color{
+    background-color: #F3E8FF;
+}
+.card-icon{    
+    width: 50px;
+    height: 50px;
+    margin-bottom: 25px;
+    margin: auto;
+    border-radius: 5px;
+}
+.special-color{
+    background-color: #009966;    
+}
+.main-color{
+    background-color: #155DFC;
+}
+
+.icon-shape{
+    background-color: #FFFFFF;
+    width: 25px;
+    height: 25px;
+    margin-top: 20px;
+    border-radius: 20%;
+    position: relative;
+    top: 12px;
+    left: 12px;  
+}
+.round-icon-shape{
+    background-color: #FFFFFF;
+    width: 25px;
+    height: 25px;
+    margin-top: 20px;
+    border-radius: 50%;
+    position: relative;
+    top: 12px;
+    left: 12px;  
+}
+.card-title{
+font-size: 16px;
+font-family: "Arimo", sans-serif;
+font-weight: 600;
+margin-bottom: 10px;
+}
+.card-content{   
+    width: 90%;    
+    margin-bottom: 30px;
+    font-size: 14px; 
+    font-weight: 400;
+    padding: 10px;  
+    
+}
+.more-benefits{
+    /* background-color: #155DFC; */
+
+}
+.image img{
+    width: 45%;
+    padding-left: 35px;
+    margin-top: 40px;
+    float: left;
+}
+.benefits-content{
+    width: 46%;
+    float: right;
+    margin: 50px 20px;
+}
+.benefits-sec-title{  
+  font-size: 22px;
+  font-weight: 600;
+  font-family:  "Arimo", sans-serif;
+  padding-top: 15px;
+}
+.benefit-tab{
+    background-color: #FFFFFF;
+    margin-top: 10px;
+    border-left: 5px #000000 solid;
+}
+.benefit-tab h6{
+font-size: 20px;
+font-family:  "Arimo", sans-serif;
+font-weight: 700;
+padding-left: 15px; 
+margin-bottom: 7px; 
+
+}
+.benefit-tab p{
+margin-top: 5px;
+padding:0 0 5px 15px;
+font-size: 12px;
+font-family:  "Arimo", sans-serif;
+font-weight: 300;
+}
